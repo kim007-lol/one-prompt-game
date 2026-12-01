@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0d1026;
+  color: #f2f0ff;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+#wrap { text-align: center; padding: 18px 12px 28px; max-width: 1000px; }
+h1 { margin: 6px 0 2px; font-size: 34px; letter-spacing: 1px; color: #ffd75e; }
+#tagline { margin: 0 0 12px; color: #b9b4e6; font-size: 15px; }
+canvas {
+  display: block;
+  margin: 0 auto;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid #2c2f5e;
+  background: #141738;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+}
+#hint { margin: 12px 0 4px; color: #cfcbe8; font-size: 14px; }
+#credit { margin: 0; color: #7f7aa8; font-size: 12px; }
